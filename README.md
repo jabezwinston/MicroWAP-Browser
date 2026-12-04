@@ -128,15 +128,21 @@ long press and auto-repeat.
 │   └── ime/              multi-tap and T9
 ├── examples/             three sketches, each with its pins.h
 ├── docs/                 the pages above
-├── extras/
+├── extras/               (GitHub main branch only)
 │   ├── MicroWAP_PC/      the PC browser
 │   └── t9dict/           the T9 word list and its generator
-└── Makefile              builds the PC browser
+└── Makefile              builds the PC browser (main branch only)
 ```
+
+The Arduino library download (Library Manager or release zip) holds
+`src/`, `examples/` and `docs/`. The rest is on the `main` branch.
 
 ## MicroWAP PC browser
 
-The same browser on a desktop, in a window drawn as a phone.
+The same browser on a desktop, in a window drawn as a phone. Builds
+for Windows, Linux and macOS are on the
+[Releases](https://github.com/jabezwinston/MicroWAP-Browser/releases)
+page. To build it yourself, clone the `main` branch:
 
 ```sh
 make sim
