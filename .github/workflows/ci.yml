@@ -30,8 +30,8 @@ jobs:
       - uses: actions/checkout@v7
       - uses: arduino/arduino-lint-action@v3
         with:
-          # "submit" until the Library Manager lists the library, then "update"
-          library-manager: submit
+          # "update": the Library Manager lists the library since 0.9.5
+          library-manager: update
           compliance: specification
 
   sketches:
