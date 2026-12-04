@@ -1,0 +1,46 @@
+#######################################
+# Syntax Coloring Map for MicroWAP
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+MicroWAP	KEYWORD1
+Config	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+begin	KEYWORD2
+loop	KEYWORD2
+navigate	KEYWORD2
+requestBlit	KEYWORD2
+keyUp	KEYWORD2
+keyDown	KEYWORD2
+keySelect	KEYWORD2
+keyLeftSoft	KEYWORD2
+keyRightSoft	KEYWORD2
+keyBack	KEYWORD2
+keyChar	KEYWORD2
+keyDigit	KEYWORD2
+keyDigitLong	KEYWORD2
+keyModeCycle	KEYWORD2
+keyModeNumeric	KEYWORD2
+keyT9Next	KEYWORD2
+setNetStatus	KEYWORD2
+rssiBars	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+WAP_KEY_OK	LITERAL1
+WAP_KEY_CANCEL	LITERAL1
+WAP_KEY_UP	LITERAL1
+WAP_KEY_DOWN	LITERAL1
+WAP_KEY_CHAR	LITERAL1
+WAP_KEY_BACKSPACE	LITERAL1
+WAP_NET_HIDDEN	LITERAL1
+WAP_NET_OFFLINE	LITERAL1
