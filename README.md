@@ -11,6 +11,13 @@ A WAP/WML 1.3 browser for microcontrollers, as an Arduino library.
 - Fetches over HTTP or a WAP gateway, through your `Client` and `UDP`.
 - No heap allocation in the core loop.
 
+
+
+https://github.com/user-attachments/assets/d1dc8783-a09e-462f-a05b-b94aecbdc320
+
+
+
+
 ## Boards
 
 | Board | Build |
