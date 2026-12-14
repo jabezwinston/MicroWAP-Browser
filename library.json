@@ -1,6 +1,6 @@
 {
   "name": "MicroWAP Browser",
-  "version": "0.9.5",
+  "version": "0.9.6",
   "description": "MicroWAP Browser: a WAP/WML 1.3 browser library for Arduino. Renders WML on any Adafruit_GFX display, takes input from any keypad, fetches content over HTTP or a WAP gateway via user-supplied Client and UDP objects. Zero heap allocation in the core loop.",
   "keywords": [
     "wap",

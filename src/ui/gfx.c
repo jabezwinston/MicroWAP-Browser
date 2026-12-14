@@ -191,7 +191,9 @@ void gfx_char(int x, int y, uint32_t cp, uint8_t style)
             cp = ' ';
         glyph = font_glyph(cp);
     }
-    int width = CHAR_WIDTH + ((style & STYLE_ITALIC) ? 1 : 0);
+    /* the whole cell the layout advances: bold and italic each a column
+     * wider, so an inverted pill and an underline have no gaps */
+    int width = CHAR_WIDTH + ((style & STYLE_ITALIC) ? 1 : 0) + ((style & STYLE_BOLD) ? 1 : 0);
     for (int col = 0; col < width; col++)
         for (int row = 0; row < CHAR_HEIGHT; row++)
             gfx_plot(x + col, y + row, cell_pixel(glyph, col, row, x, style));
