@@ -375,7 +375,7 @@
 /* ---- The product: Options > About (and the simulator's (i)) ---- */
 #define WAP_PRODUCT_NAME      "MicroWAP Browser"
 #define WAP_PRODUCT_SHORT     "MicroWAP"         /* the start screen's title */
-#define WAP_VERSION           "0.9.5"
+#define WAP_VERSION           "0.9.6"
 #define WAP_COPYRIGHT         "\xC2\xA9 2026 Jabez Winston"   /* (c), in UTF-8 */
 #define WAP_LICENSE           "Apache License 2.0"
 

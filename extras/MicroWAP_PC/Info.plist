@@ -11,8 +11,8 @@
 	<key>CFBundleDisplayName</key>           <string>MicroWAP Browser</string>
 	<key>CFBundlePackageType</key>           <string>APPL</string>
 	<key>CFBundleSignature</key>             <string>????</string>
-	<key>CFBundleShortVersionString</key>    <string>0.9.5</string>
-	<key>CFBundleVersion</key>               <string>0.9.5</string>
+	<key>CFBundleShortVersionString</key>    <string>0.9.6</string>
+	<key>CFBundleVersion</key>               <string>0.9.6</string>
 	<key>LSMinimumSystemVersion</key>        <string>11.0</string>
 	<key>LSApplicationCategoryType</key>     <string>public.app-category.developer-tools</string>
 	<key>NSPrincipalClass</key>              <string>NSApplication</string>

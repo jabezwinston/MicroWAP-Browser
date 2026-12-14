@@ -14,8 +14,8 @@
 1 ICON "sim.ico"
 
 VS_VERSION_INFO VERSIONINFO
-FILEVERSION     0, 9, 5, 0
-PRODUCTVERSION  0, 9, 5, 0
+FILEVERSION     0, 9, 6, 0
+PRODUCTVERSION  0, 9, 6, 0
 FILEOS          VOS_NT_WINDOWS32
 FILETYPE        VFT_APP
 BEGIN
@@ -25,11 +25,11 @@ BEGIN
         BEGIN
             VALUE "CompanyName", "Jabez Winston"
             VALUE "FileDescription", "MicroWAP Browser"
-            VALUE "FileVersion", "0.9.5"
+            VALUE "FileVersion", "0.9.6"
             VALUE "LegalCopyright", "Copyright (C) 2026 Jabez Winston"
             VALUE "OriginalFilename", "microwap.exe"
             VALUE "ProductName", "MicroWAP Browser"
-            VALUE "ProductVersion", "0.9.5"
+            VALUE "ProductVersion", "0.9.6"
         END
     END
     BLOCK "VarFileInfo"

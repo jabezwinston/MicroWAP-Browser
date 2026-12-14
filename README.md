@@ -180,6 +180,7 @@ the top left shows the version and licences.
 
 ## Licence
 
-Apache License 2.0 (`LICENSE`). Every source file carries its
-`SPDX-License-Identifier`. The PC browser links mbedTLS (Apache-2.0).
+Apache License 2.0
+
+The PC browser links mbedTLS (Apache-2.0).
 The Windows exe also carries the mingw-w64 runtime.
